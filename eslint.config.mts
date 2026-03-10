@@ -12,7 +12,7 @@ export default defineConfig([
     languageOptions: {
       parser: tseslint.parser,
       parserOptions: {
-        project: './tsconfig.json' // тут ESLint читає compilerOptions з tsconfig.json
+        project: './tsconfig.json'
       }
     }
   },
